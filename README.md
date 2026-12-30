@@ -98,7 +98,7 @@ Verwandt: [Leicht zuerst?](https://github.com/sebastianhanisch-net/leicht-zuerst
   wenigen hundert Übungen vorbei, und beim Lerner mit Q-Werten ist er nach 500 Übungen ein Rückstand.
 * Wie groß der **spätere Schaden** ist, hängt am Lernmodell (mit Q-Werten fast null), an den Startschwierigkeiten (alle gleich bei 12 % richtig: fast weg;
   alle gleich bei 2 %: bleibt) und daran, wo die Münzwürfe liegen (als schwerste Griffe: nach 6.000 Übungen kleiner, nach 30.000 größer).
-* Er hängt auch am **Maß**: Zählt man nur die schon sicher sitzenden Griffe, liegt „mal klappt, mal nicht“ nach 6.000 Übungen noch vorn oder gleichauf.
+* Er hängt auch am **Maß**: Zählt man nur die schon sicher sitzenden Griffe, liegt „mal klappt, mal nicht“ nach 6.000 Übungen meist noch vorn oder gleichauf; bei 15 und 20 Münzwürfen, die 9 von 10 Mal halten, schon knapp dahinter.
 * Wird oft Geübtes zusätzlich seltener gewählt, ist am Ende fast alles aufgeholt; unterwegs bleibt ein Rückstand.
 * Gewählt wird im Verhältnis zum Wert. Softmax oder „die besten K“, wie in den zitierten Arbeiten, sind nicht gemessen.
 * Die Regeln bekommen die wahre Erfolgsquote; „nach Rückstand“ zusätzlich die bestmögliche.

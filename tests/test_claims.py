@@ -36,6 +36,15 @@ def test_zelle_neu_gerechnet_gleicht_den_daten(auftrag):
 
 
 @pytest.mark.parametrize("k,q", ALLE)
+def test_an_sicheren_griffen_ist_die_faustregel_nach_6000_nur_in_zwei_faellen_hinten(k, q):
+    abstand = E.sicher("p(1-p)", k, q, MITTE) - E.sicher("gleich", k, q, MITTE)
+    if (k, q) in ((15, 0.9), (20, 0.9)):
+        assert abstand < -0.01
+    else:
+        assert abstand >= -5e-3
+
+
+@pytest.mark.parametrize("k,q", ALLE)
 def test_frueh_liegt_mal_so_mal_so_vorn(k, q):
     assert w("p(1-p)", k, q, FRUEH) > w("gleich", k, q, FRUEH)
 
